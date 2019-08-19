@@ -1,1 +1,1 @@
-Welcome to the Notes wiki!
+https://0x0fff.com/spark-memory-management/
