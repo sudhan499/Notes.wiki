@@ -1,4 +1,4 @@
 **Useful Links:** <br>
 https://0x0fff.com/spark-memory-management/ <br>
-http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html
+http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html <br>
 https://medium.com/@radek.strnad/tips-for-using-jdbc-in-apache-spark-sql-396ea7b2e3d3
