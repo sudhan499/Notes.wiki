@@ -1,3 +1,4 @@
-CDH:
+Hive Optimizations:
 
-file:/opt/cloudera/parcels/CDH-5.13.1-1.cdh5.13.1.p0.2/jars/hive-common-1.1.0-cdh5.13.1.jar!/hive-log4j.properties
+https://towardsdatascience.com/apache-hive-optimization-techniques-1-ce55331dbf5e<br>
+https://towardsdatascience.com/apache-hive-optimization-techniques-2-e60b6200eeca
