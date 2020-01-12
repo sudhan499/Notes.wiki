@@ -3,4 +3,5 @@ https://0x0fff.com/spark-memory-management/ <br>
 http://homepage.cs.latrobe.edu.au/zhe/ZhenHeSparkRDDAPIExamples.html <br>
 https://medium.com/@radek.strnad/tips-for-using-jdbc-in-apache-spark-sql-396ea7b2e3d3<br>
 https://databricks.gitbooks.io/databricks-spark-knowledge-base/content/<br>
-https://umbertogriffo.gitbooks.io/apache-spark-best-practices-and-tuning/content/
+https://umbertogriffo.gitbooks.io/apache-spark-best-practices-and-tuning/content/<br>
+https://labs.criteo.com/2018/01/spark-out-of-memory/
