@@ -6,3 +6,4 @@ https://databricks.gitbooks.io/databricks-spark-knowledge-base/content/<br>
 https://umbertogriffo.gitbooks.io/apache-spark-best-practices-and-tuning/content/<br>
 https://labs.criteo.com/2018/01/spark-out-of-memory/<br>
 https://db-blog.web.cern.ch/blog/luca-canali/2017-06-diving-spark-and-parquet-workloads-example
+https://www.youtube.com/watch?v=iwQel6JHMpA(Lessons From the Field: Applying Best Practices to Your Apache Spark Applications - Silvio Fiorito)
